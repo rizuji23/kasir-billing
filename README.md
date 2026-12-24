@@ -2,7 +2,7 @@
 
 A comprehensive, open-source Point of Sale (POS) and Billing management system specifically designed for billiard arenas and cafes. Built with Electron, React, and Prisma for high performance and reliability on desktop environments.
 
-![App Screenshot](https://via.placeholder.com/800x450?text=Kasir+Billing+Preview)
+![App Screenshot](https://github.com/rizuji23/kasir-billing/blob/main/Screenshot%20From%202026-12-24%2020-40-46.png)
 
 ## 🚀 Key Features
 
