@@ -2,6 +2,9 @@
 
 ![App Screenshot](https://github.com/rizuji23/kasir-billing/blob/main/Screenshot%20From%202026-12-24%2020-40-46.png)
 
+| <img width="1604" alt="" src="https://github.com/rizuji23/kasir-billing/blob/main/IMG_20250226_205822.jpg"> | <img width="1604" alt="" src="https://github.com/rizuji23/kasir-billing/blob/main/IMG_20250227_232914.jpg"> |
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
 Aplikasi kasir untuk **tempat billiard yang juga punya cafe**. Aplikasi ini dipasang di komputer kasir dan membantu Anda:
 
 - menghitung waktu dan biaya main di setiap meja,
